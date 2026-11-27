@@ -1,0 +1,26 @@
+name: Bug report / 问题反馈
+description: Reproducible extension issue; never attach API keys or private learning backups.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Extension version / 扩展版本
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Chrome version, theme and zoom / 系统、浏览器、主题与缩放
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected and actual behavior / 步骤、预期与实际
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence / 脱敏证据
+      description: Avoid keys, account details, private text and browser profiles. 安全问题请按 SECURITY.md 处理。
