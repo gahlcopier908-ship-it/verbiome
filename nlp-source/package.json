@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "description": "Rebuild the offline NLP worker bundled with Arshu Reader V1.0.22",
+  "scripts": {
+    "build": "esbuild nlp-worker-entry.js --bundle --platform=browser --format=iife --target=chrome116 --minify --outfile=../nlp-worker.js"
+  },
+  "dependencies": {
+    "compromise": "14.18.0",
+    "wink-nlp": "2.4.0",
+    "wink-eng-lite-web-model": "1.8.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

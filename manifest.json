@@ -1,0 +1,81 @@
+{
+  "manifest_version": 3,
+  "name": "Verbiome",
+  "version": "1.0.42",
+  "description": "A Personal Language Learning Environment. Read real text, build language assets, practise and review. Optional AI.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "sidePanel",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_title": "打开 Verbiome 学习侧栏",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "theme-engine.js",
+        "language-store.js",
+        "learning-context.js",
+        "local-dictionary.js",
+        "local-speech.js",
+        "speech-engine.js",
+        "machine-translation.js",
+        "ui-components.js",
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "local-dictionary.json",
+        "dictionary-packs/*/*.json",
+        "dictionary-packs/index.json"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "minimum_chrome_version": "116",
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "commands": {
+    "open-reader": {
+      "suggested_key": {
+        "default": "Alt+Shift+L",
+        "mac": "Alt+Shift+L"
+      },
+      "description": "打开 Verbiome 学习侧栏"
+    }
+  },
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

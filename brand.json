@@ -1,0 +1,40 @@
+{
+  "name": "Verbiome",
+  "descriptor": "A Personal Language Learning Environment.",
+  "full_statement": "Verbiome — A Personal Language Learning Environment.",
+  "descriptor_zh": "个人语言学习环境",
+  "positioning_zh": "以阅读为入口，以语言习得为核心，以长期积累为价值。",
+  "intro_zh": "读真实内容，积累自己的表达，在练习与复习中持续使用。",
+  "version": "1.0.42",
+  "colors": {
+    "navy": "#0A1931",
+    "blue": "#008BFF",
+    "mint": "#35F0BD",
+    "canvas": "#F5F5F7",
+    "surface": "#FFFFFF"
+  },
+  "assets": {
+    "wordmark": "icons/wordmark.svg",
+    "symbol": "icons/mark.svg",
+    "original_wordmark": "icons/brand/wordmark-original.png",
+    "original_symbol": "icons/brand/symbol-original.png",
+    "icon_sizes": [
+      16,
+      32,
+      48,
+      128,
+      256,
+      512,
+      1024
+    ]
+  },
+  "asset_note": "SVG files are viewport containers embedding the supplied PNGs, not native vector originals. Original white backgrounds are preserved.",
+  "new_user_accent": "ocean",
+  "existing_user_accent": "preserve",
+  "pillars": [
+    "原文语境",
+    "个人语言资产",
+    "主动输出",
+    "长期积累"
+  ]
+}

@@ -1,0 +1,21 @@
+.side .ai-progress{position:sticky;top:6px;z-index:8;pointer-events:none;margin:3px 8px 8px}
+.side .ai-progress-card{display:flex;gap:12px;align-items:center;padding:13px 15px;border:1px solid #bdd8f8;border-radius:16px;background:#f7fbffed;box-shadow:0 12px 28px #203c621b;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.side .ai-progress-orb{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:11px;background:#e6f1ff;color:#1474dd}
+.side .ai-progress-copy{min-width:0;flex:1;display:grid;gap:4px}
+.side .ai-progress-copy strong{font-size:12px;color:#214c75}
+.side .ai-progress-copy>span{font-size:10px;color:#66839e;line-height:1.45}
+.side .ai-progress-track{height:3px;border-radius:99px;overflow:hidden;background:#dceafb;margin-top:4px}
+.side .ai-progress-track span{display:block;width:35%;height:100%;border-radius:99px;background:#2687ef;animation:arshu-ai-wait 1.6s ease-in-out infinite alternate}
+.side .ai-progress.received .ai-progress-track span{width:100%;animation:none}
+@keyframes arshu-ai-wait{from{transform:translateX(-100%)}to{transform:translateX(290%)}}
+.side .phrase-title-row{display:flex;align-items:center;gap:5px}
+.side .phrase-title-row strong{display:inline;min-width:0}
+.side .phrase-speaker{display:inline-grid;place-items:center;flex:none;width:26px;height:26px;padding:0;border:0;border-radius:8px;background:#e8f2ff;color:#1372d4;font-size:15px;line-height:1;cursor:pointer}
+.side .phrase-speaker:hover,.side .phrase-speaker:focus-visible{background:#d7eaff;outline:2px solid #a4ceff}
+.side .phrase-pill{display:inline-flex;align-items:center;justify-content:space-between;gap:8px}
+.side #collocations .phrase-pill{display:flex!important;align-items:center}
+.side .utility-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+.side .top-actions{grid-template-columns:repeat(4,minmax(0,1fr))}
+.side .top-actions button,.side .top-actions #bookmark{grid-column:span 1}
+@media(prefers-reduced-motion:reduce){.side .ai-progress-track span{animation:none;width:55%}}
+.side .phrase-extra-row{display:flex;align-items:center;justify-content:space-between;gap:7px}

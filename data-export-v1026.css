@@ -1,0 +1,15 @@
+.workspace .data-export-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:23px;align-items:start}
+.workspace .data-export-card{padding:clamp(20px,3vw,30px);border:1px solid #e4e7ed;border-radius:22px;background:#fff;box-shadow:0 3px 18px #14273d08}
+.workspace .data-export-kicker{color:#7891ae;font-size:11px;font-weight:700;letter-spacing:.06em}
+.workspace .data-export-card h2{font-size:21px;letter-spacing:-.035em;margin:8px 0;color:#202b3a}
+.workspace .data-export-card p{color:#697585;font-size:13px;line-height:1.75;margin:0 0 16px}
+.workspace .data-export-card small{display:block;color:#8994a2;font-size:11px;line-height:1.6;margin-top:14px}
+.workspace .data-export-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.workspace .data-export-card button,.workspace .data-export-card .import-label{display:inline-flex;align-items:center;justify-content:center;min-height:39px;padding:8px 13px;border-radius:11px;border:1px solid #cbd8e8;background:#fff;color:#345a83;font-size:12px;font-weight:600;line-height:1.3;font-family:inherit;cursor:pointer;text-decoration:none}
+.workspace .data-export-card #export-profile,.workspace .data-export-card #export{background:#007aff;color:#fff;border-color:#007aff}
+.workspace .export-counts{font-size:12px;color:#58718d;background:#f2f7fd;border-radius:11px;padding:10px 12px;margin:15px 0}
+.workspace .profile-options{display:grid;gap:9px;margin:12px 0 18px}
+.workspace .profile-options label{display:flex;align-items:center;gap:9px;color:#3a485a;font-size:13px;cursor:pointer}
+.workspace .profile-options input{min-height:auto;width:17px;height:17px;margin:0;accent-color:#007aff}
+.workspace #export-profile-status{min-height:18px;margin:10px 0 0}
+@media(max-width:850px){.workspace .data-export-grid{grid-template-columns:minmax(0,1fr)}}

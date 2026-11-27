@@ -1,0 +1,1 @@
+(() => {'use strict';window.VerbiomeSpeechControls={bind(play,stop,getText,status=()=>{}){const component=VerbiomeUI.player({getText,onStatus:status});play.replaceWith(component.element);stop.remove();return ()=>component.destroy();}};})();

@@ -1,0 +1,34 @@
+{
+  "name": "verbiome",
+  "version": "1.0.42",
+  "private": true,
+  "description": "A local-first Chrome extension for reading, language assets, active practice and optional BYOK AI.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node tools/test.cjs",
+    "build:nlp": "npm ci --prefix nlp-source --ignore-scripts && npm run build --prefix nlp-source && node tools/check-nlp.cjs",
+    "verify": "node tools/verify.cjs",
+    "package": "node tools/package-all.cjs",
+    "smoke": "node tools/browser-smoke.cjs",
+    "acceptance": "node tools/acceptance.cjs",
+    "build:brand": "node tools/build-brand.cjs"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.4",
+    "jsdom": "26.1.0",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  },
+  "license": "MIT",
+  "author": "ARSHU (王淑仪)",
+  "keywords": [
+    "chrome-extension",
+    "language-learning",
+    "reading",
+    "vocabulary",
+    "local-first",
+    "byok"
+  ]
+}

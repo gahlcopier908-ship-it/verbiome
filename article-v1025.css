@@ -1,0 +1,67 @@
+/* Article-first reading surface for V1.0.25. */
+.workspace:has(#articles:not(.hidden)) main{max-width:1720px;padding-left:clamp(18px,3vw,52px);padding-right:clamp(18px,3vw,52px)}
+.workspace .reading-shell{grid-template-columns:minmax(0,1fr) minmax(235px,268px);gap:18px}
+.workspace .reading-paper{padding:clamp(23px,3vw,44px);background:#fff;box-shadow:0 6px 30px #182d4508}
+.workspace .reading-paper h2{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.03em}
+.workspace .reading-voice{flex-wrap:wrap}
+.workspace .reading-voice .action{background:#fff;border-color:#e1e8f0;color:#476482}
+.workspace .reading-voice .action:first-child{background:#ecf5ff;border-color:#d5e7fa;color:#0c6dca}
+.workspace .reading-paragraph{width:calc(100% - 214px);min-height:42px;position:relative;border-left:0;border-radius:10px;margin:0 0 13px;padding:11px 12px 11px 30px;cursor:text;transition:background .16s}
+.workspace .reading-paragraph.focused{background:#f3f8ff;box-shadow:inset 3px 0 #69a9ee}
+.workspace .reading-paragraph .reading-text{line-height:1.85}
+.workspace .reading-paragraph .paragraph-index{left:8px;top:17px}
+.workspace .reading-paragraph .paragraph-note-mark{border:0;background:#edf6ff;color:#2679bd;border-radius:999px;padding:4px 9px;font:10px -apple-system,BlinkMacSystemFont,sans-serif;cursor:pointer;margin-top:7px}
+.workspace .reading-text mark.article-annotation-mark{background:#fff0bd;color:inherit;border-radius:3px;cursor:pointer;box-decoration-break:clone}
+.workspace .reading-text mark.article-cue-mark{background:#d8ecff;color:inherit;border-radius:3px;box-decoration-break:clone}
+.workspace .reading-text.reading-target{outline:1px solid #d3e8fd;outline-offset:7px;border-radius:4px}
+.workspace .article-margin-notes{position:absolute;left:calc(100% + 16px);top:0;width:195px;display:grid;gap:7px;max-height:170px;overflow:auto;scrollbar-width:thin}
+.workspace .article-margin-note,.workspace .margin-note-card{white-space:pre-line;word-break:break-word;text-align:left;background:#fff;border:1px solid #dfe8f3;border-radius:12px;color:#3d566e;padding:10px 11px;font-size:11px;line-height:1.55;box-shadow:0 3px 15px #263e590b;cursor:pointer}
+.workspace .article-margin-note:hover,.workspace .margin-note-card:hover{border-color:#83b8ef;background:#f7fbff}
+.workspace .reading-rail{padding:0;top:16px;max-height:calc(100vh - 32px);border-radius:18px;box-shadow:0 4px 18px #2039540b}
+.workspace .insights-head{padding:18px 18px 14px;border-bottom:1px solid #edf0f4}
+.workspace .insights-head h3{margin:7px 0 5px;font-size:17px;letter-spacing:-.035em}
+.workspace .insights-head p,.workspace .insights-foot{font-size:10px;color:#91a0af;line-height:1.6;margin:0}
+.workspace .insights-foot{padding:14px 17px 18px}
+.workspace .insight-group{padding:14px 13px;border-bottom:1px solid #edf0f4;display:grid;gap:5px}
+.workspace .insight-label{font-size:11px;color:#49647f;padding:0 4px 4px}
+.workspace .insight-item{display:block;border:0;border-radius:10px;text-align:left;padding:9px 10px;background:transparent;color:#3f5872;font:12px/1.5 Georgia,serif;cursor:pointer}
+.workspace .insight-item:hover{background:#f2f7fd}
+.workspace .insight-item small{display:block;margin-top:4px;font:10px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;color:#7f9bb6}
+.workspace .legacy-note summary{font-size:11px;cursor:pointer;color:#54779c}
+.workspace .legacy-note textarea{width:100%;min-height:62px;margin-top:8px;font-size:11px}
+.workspace .margin-note-card{display:block;width:100%}
+.workspace .article-note-editor{position:absolute;z-index:3;left:calc(100% + 16px);top:0;width:205px;background:#fff;border:1px solid #acd3f5;border-radius:13px;box-shadow:0 10px 30px #1f3e6026;padding:13px;font:11px/1.5 -apple-system,BlinkMacSystemFont,sans-serif}
+.workspace .annotation-editor-quote{color:#4a6b8c;border-left:2px solid #b4d7f7;padding-left:8px;max-height:70px;overflow:auto;margin-bottom:9px;overflow-wrap:anywhere}
+.workspace .article-note-editor textarea{width:100%;min-height:92px;font-size:11px;padding:8px}
+.workspace .annotation-editor-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.workspace .annotation-editor-actions button{font-size:10px;padding:6px 8px;border-radius:8px;border:1px solid #dce8f4;background:#f8fbff;color:#326b9e;cursor:pointer}
+.workspace .annotation-editor-actions button:last-child{background:#1979d4;border-color:#1979d4;color:#fff}
+.workspace .annotation-save-state{font-size:10px;color:#488b69}
+.article-selection-bar{position:fixed;z-index:70;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:5px;max-width:calc(100vw - 22px);padding:7px;border:1px solid #dbe5f0;background:#fff;border-radius:14px;box-shadow:0 14px 40px #162e4a35;font:11px -apple-system,BlinkMacSystemFont,sans-serif}
+.article-selection-bar span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;max-width:200px;color:#6c8299;padding:0 7px}
+.article-selection-bar button{border:0;background:#eff6ff;color:#2575b9;padding:7px 9px;border-radius:8px;white-space:nowrap;cursor:pointer}
+.workspace .desk-backdrop{position:fixed;z-index:35;inset:0;background:#142a4036;backdrop-filter:blur(2px)}
+.workspace .study-desk{position:fixed;z-index:36;right:0;top:0;bottom:0;width:min(470px,calc(100vw - 30px));background:#fff;border-left:1px solid #dce8f3;box-shadow:-16px 0 45px #1a355326;overflow:auto;padding:0 22px 28px}
+.workspace .study-desk-head{position:sticky;top:0;background:#fff;padding:20px 0 14px;border-bottom:1px solid #e8edf3;z-index:1}
+.workspace .study-desk-head h2{font-size:21px;margin:7px 0 0;letter-spacing:-.04em}
+.workspace .desk-close{float:right;border:0;background:#edf3f9;color:#63809b;border-radius:9px;width:30px;height:30px;cursor:pointer}
+.workspace .desk-origin{border:1px solid #e0eaf4;background:#f7fbff;border-radius:14px;padding:14px;margin:18px 0}
+.workspace .desk-origin small{font-size:10px;color:#6393c0}
+.workspace .desk-origin p{font:15px/1.7 Georgia,serif;color:#2f4760}
+.workspace .desk-origin button{border:1px solid #d7e6f4;background:#fff;color:#347bb7;padding:7px 9px;border-radius:8px;margin:0 5px 4px 0;font-size:11px;cursor:pointer}
+.workspace .desk-tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#eef3f8;border-radius:11px;padding:4px;gap:2px;position:sticky;top:83px;z-index:1}
+.workspace .desk-tabs button{border:0;border-radius:8px;padding:8px 3px;background:transparent;color:#71869b;cursor:pointer;font-size:11px}
+.workspace .desk-tabs button.selected{background:#fff;color:#176fc0;box-shadow:0 1px 5px #183d6218}
+.workspace .desk-panel{padding:17px 1px;font-size:12px;color:#526a80;line-height:1.7}
+.workspace .desk-panel h3{font-size:13px;color:#284965;margin:14px 0 6px}
+.workspace .desk-panel p{margin:5px 0 13px}
+.workspace .desk-panel button{border:1px solid #dbe8f4;background:#f6faff;color:#2773b0;border-radius:9px;padding:8px 10px;cursor:pointer;font-size:11px;margin:3px 6px 5px 0}
+.workspace .desk-panel textarea{display:block;width:100%;min-height:96px;resize:vertical;font-size:12px}
+.workspace .desk-chips{display:flex;flex-wrap:wrap;gap:5px}.workspace .desk-phrase,.workspace .desk-segment,.workspace .desk-context,.workspace .unattached-note{padding:10px;background:#f7faff;border-radius:10px}
+.workspace .desk-phrase{border-bottom:1px solid #e6edf3}.workspace .desk-phrase strong{display:block}.workspace .desk-phrase small{display:block;color:#8c9bab}
+.workspace .article-map-desk .map-link{display:block;text-align:left;width:100%;white-space:pre-line}.workspace .article-map-desk .summary-fold textarea{margin:9px 0}
+.workspace .insights-mobile-toggle{display:none}
+@media(max-width:1200px){.workspace .reading-shell{grid-template-columns:minmax(0,1fr) 225px}.workspace .reading-paper{padding:24px}.workspace .reading-paragraph{width:calc(100% - 186px)}.workspace .article-margin-notes{width:168px}.workspace .article-note-editor{width:175px}}
+@media(max-width:940px){.workspace .reading-shell{display:block}.workspace .reading-paper{padding:clamp(20px,4vw,35px)}.workspace .reading-paragraph{width:100%}.workspace .article-margin-notes{position:relative;left:auto;top:auto;width:100%;max-height:none;display:none;margin:9px 0 0}.workspace .reading-paragraph.focused .article-margin-notes{display:grid}.workspace .article-note-editor{position:relative;left:auto;top:auto;width:min(100%,480px);margin:10px 0}.workspace .reading-rail{position:fixed;left:12px;right:12px;top:auto;bottom:10px;max-height:54px;overflow:hidden;z-index:20;border-radius:15px}.workspace .reading-rail.expanded{max-height:min(70vh,600px);overflow:auto}.workspace .insights-mobile-toggle{display:block;width:100%;text-align:center;background:#fff;border:0;color:#3078ba;font-size:12px;padding:16px;cursor:pointer}.workspace .reading-rail:not(.expanded) .insights-head,.workspace .reading-rail:not(.expanded) .insight-group,.workspace .reading-rail:not(.expanded) .insights-foot{display:none}.workspace #articles{padding-bottom:75px}}
+@media(max-width:560px){.workspace .reading-paper{padding:24px 13px}.workspace .reading-paragraph{padding-left:26px;padding-right:8px}.workspace .reading-paragraph .reading-text{font-size:16px}.workspace .study-desk{top:7vh;left:0;right:0;bottom:0;width:100%;border-radius:22px 22px 0 0;padding:0 17px 24px}.workspace .reading-voice{width:100%}.workspace .reading-voice .action{font-size:11px;padding:7px 9px}.article-selection-bar span{display:none}.article-selection-bar button{padding:8px}.workspace .article-margin-notes{display:none!important}.workspace .reading-paragraph.focused:has(.paragraph-note-mark) .article-margin-notes{display:grid!important}}
+@media(prefers-reduced-motion:reduce){.workspace .reading-paragraph{transition:none}}
