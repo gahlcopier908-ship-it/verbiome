@@ -1,0 +1,1 @@
+const {spawnSync}=require('child_process');const command=process.env.VERBIOME_PYTHON||(process.platform==='win32'?'python':'python3');const r=spawnSync(command,process.argv.slice(2),{stdio:'inherit'});if(r.error){console.error('Python 3.12+ required; set VERBIOME_PYTHON to its executable.');process.exit(1);}process.exit(r.status||0);

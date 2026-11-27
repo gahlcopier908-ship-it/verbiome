@@ -1,0 +1,12 @@
+{
+  "reason": "User supplied new wordmark and square symbol and requested product branding on 2026-10-13",
+  "changed_protected_files": [
+    "icons/icon-16.png",
+    "icons/icon-32.png",
+    "icons/icon-48.png",
+    "icons/icon-128.png",
+    "icons/mark.svg",
+    "workbook-print.html",
+    "workbook-print.js"
+  ]
+}

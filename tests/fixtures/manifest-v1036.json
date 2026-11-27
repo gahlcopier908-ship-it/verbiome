@@ -1,0 +1,76 @@
+{
+  "manifest_version": 3,
+  "name": "Verbiome · Language Learning",
+  "version": "1.0.36",
+  "description": "以真实阅读为入口，积累、复习并使用自己的语言。离线词典与本地分析，可选按需 AI。",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "sidePanel",
+    "permissions",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_title": "打开 Verbiome 学习侧栏"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "theme-engine.js",
+        "language-store.js",
+        "local-dictionary.js",
+        "speech-engine.js",
+        "machine-translation.js",
+        "ui-components.js",
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "local-dictionary.json",
+        "dictionary-packs/*/*.json",
+        "dictionary-packs/index.json"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "minimum_chrome_version": "116",
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "commands": {
+    "open-reader": {
+      "suggested_key": {
+        "default": "Alt+Shift+L",
+        "mac": "Alt+Shift+L"
+      },
+      "description": "打开 Verbiome 学习侧栏"
+    }
+  },
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
